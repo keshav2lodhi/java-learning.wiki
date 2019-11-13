@@ -3,3 +3,7 @@ Welcome to the java-learning wiki!
 ## Problems and solutions using data structures and algorithms using Java
 * What is ConcurrentModificationException in Java? How to handle it?
   * **Ans:** https://www.baeldung.com/java-concurrentmodificationexception
+* Calculating the memory usage of the Object and Array in Java.
+  * **Ans:** 
+    1. https://dzone.com/articles/java-how-to-calculate-size-of-objects-amp-arrays-b
+    1. https://plumbr.io/blog/memory-leaks/calculating-the-size-of-java-collections
