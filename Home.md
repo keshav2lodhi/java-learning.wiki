@@ -9,3 +9,5 @@ Welcome to the java-learning wiki!
     1. https://plumbr.io/blog/memory-leaks/calculating-the-size-of-java-collections
 * What is the concrete class in Java?
   * **Ans:** https://www.geeksforgeeks.org/concrete-class-in-java/
+* Difference between abstract class and interface.
+  * **Ans:** https://www.javatpoint.com/difference-between-abstract-class-and-interface
