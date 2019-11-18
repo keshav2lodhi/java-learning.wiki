@@ -15,5 +15,7 @@ Welcome to the java-learning wiki!
   * **Ans:** https://www.baeldung.com/java-stack-heap
 * How we can execute any code even before the main method?
   * **Ans:** https://stackoverflow.com/questions/18933656/i-want-to-print-hello-even-before-main-is-executed
-* Checked vs Unchecked Exceptions in Java
+* Checked vs Unchecked Exceptions in Java.
   * **Ans:** https://www.geeksforgeeks.org/checked-vs-unchecked-exceptions-in-java/
+* Variables in Java.
+  * **Ans:** https://www.geeksforgeeks.org/variables-in-java/
